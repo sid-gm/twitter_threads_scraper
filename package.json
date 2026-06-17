@@ -1,0 +1,14 @@
+{
+  "name": "twitter-threads-scraper",
+  "version": "1.0.0",
+  "description": "Chrome extension that scrapes public X (Twitter) and Threads posts into a local JSON file.",
+  "private": true,
+  "license": "MIT",
+  "scripts": {
+    "build": "bash build.sh"
+  },
+  "devDependencies": {
+    "@types/chrome": "^0.0.268",
+    "esbuild": "^0.20.0"
+  }
+}

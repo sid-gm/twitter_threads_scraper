@@ -1,0 +1,24 @@
+{
+  "manifest_version": 3,
+  "name": "Twitter & Threads Scraper",
+  "version": "1.0.0",
+  "description": "Scrape public posts and replies from X (Twitter) and Threads into a local JSON file. No account or API key required.",
+  "permissions": ["contextMenus", "storage", "activeTab", "scripting", "alarms", "tabs"],
+  "host_permissions": [
+    "https://x.com/*",
+    "https://twitter.com/*",
+    "https://www.threads.net/*",
+    "https://www.threads.com/*"
+  ],
+  "background": { "service_worker": "background.js" },
+  "content_scripts": [{
+    "matches": [
+      "https://x.com/*",
+      "https://twitter.com/*",
+      "https://www.threads.net/*",
+      "https://www.threads.com/*"
+    ],
+    "js": ["content.js"]
+  }],
+  "action": { "default_popup": "popup.html", "default_icon": "icons/icon48.png" }
+}
